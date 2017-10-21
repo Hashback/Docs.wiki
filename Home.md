@@ -1,6 +1,6 @@
-# Welcome to the Hashback Wiki
+# Welcome to  Hashback Wiki
 
-Here you may find all the Hashback project documentation. Including all Legal documents, Status updates, White Paper, System Documentation (Architecture, API etc.)
+Here you will find all of Hashback's project documentation. Including all legal documentation, status updates, whitepaper, system documentation (Architecture, API etc.), and so on.
 
 ## Status
 
